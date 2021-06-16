@@ -1,11 +1,22 @@
 <details>
     <summary><a href="../Javascript">Javascript</a></summary>
     <ul>
-        <li> <a href="../Javascript">A classe Cell</a></li>
-        <li> <a href="../Javascript">A classe Grid</a></li>
-        <li> <a href="../Javascript">A classe GenerationControl</a></li>
-        <li> <a href="../Javascript">A classe Cell</a></li>
-        <li> <a href="../Javascript">A classe Cell</a></li>
-        <li> <a href="../Javascript">A classe Cell</a></li>
+        <li> <a href="../">A classe Cell</a></li>
+        <li> <a href="../">A classe Grid</a></li>
+        <li> <a href="../">A classe GenerationControl</a></li>
+    </ul>
+</details>
+
+<details>
+    <summary><a href="../">HTML</a></summary>
+    <ul>
+        <li> <a href="../">...</a></li>
+    </ul>
+</details>
+
+<details>
+    <summary><a href="../">CSS</a></summary>
+    <ul>
+        <li> <a href="../">...</a></li>
     </ul>
 </details>
