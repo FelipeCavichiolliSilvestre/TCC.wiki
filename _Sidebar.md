@@ -21,7 +21,7 @@ git push
 <details>
     <summary>Javascript</summary>
     <ul>
-        <li><details>
+        <details>
             <summary>Classes</summary>
             <ul>
                 <li> <a href="Cell">A classe Cell</a></li>
@@ -34,6 +34,6 @@ git push
                 <li> <a href="">A classe GenerationControl</a></li>
                 <li> <a href="">A classe GameOfLife</a></li>
             </ul>
-        </details></li>
+        </details>
     </ul>
 </details>
