@@ -107,6 +107,10 @@ Nota: Células nas bordas do "grid" não possuem 8 vizinhos, a implicação diss
 
 
 
+## countNeighboursAlive
+Parâmetros:
+* void
+
 
 
 
