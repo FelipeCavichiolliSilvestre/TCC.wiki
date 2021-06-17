@@ -44,14 +44,14 @@ Define o tamanho de cada célula em pixels. Seu valor é definido por passagem d
 
 
 
-## alive :bool
+## alive :bool = false
 
 Define o estado atual da célula.<br>
 <br><br>
 
 
 
-## nextGen :bool
+## nextGen :bool = false
 
 Define qual será o estado da célula na proxima geração. Se faz necessário ter 2 váriaveis diferentes para o estado atual e para o estado futuro da célula pois a cada geração o estado futuro de <b>TODAS</b> as células são definidas <b>SIMULTANEAMENTE</b><br>
 <br><br>
@@ -70,12 +70,43 @@ O seu valor é definido a partir do método [setNeighbours](.)<br>
 
 # Métodos
 ## Construtor
-Argumentos:
+Parâmetros:
 * x :int
 * y :int
 * width :int
+
+Inicia o valor dos atributos 'x','y' e 'width' com base nos argumentos passados pelo construtor.<br>
+<br><br>
+
+
+
+## drawSelf
+Parâmetros:
+* void
+
 Retorno:
 * void
+
+Caso a célula esteja viva a desenhará no &lt;canvas&gt;, há também uma diminuição nas dimensões da célula, de forma que entre duas células vivas exista um espaço vazio.<br>
+Nota: Em escalas pequenas o espaço vazio é menor que um pixel, acarretando na junção visual das células<br>
+<br><br>
+
+
+
+## setNeighbours
+Parâmetros:
+* grid :Cell[ ][ ]
+
+Retorno:
+* void
+
+A classe Cell utilizará os atributos 'x','y' e 'width' para determinar em qual posição ela se encontra no "grid" que foi passado por argumento.<br>
+Utilizará então essa informação, juntamnete com o "grid", para popular o atributo 'neighbours' com as suas células vizinhas.<br>
+Nota: Células nas bordas do "grid" não possuem 8 vizinhos, a implicação disso no autônomo celular é que essas células possuem um número fixo de células mortas.<br>
+<br><br>
+
+
+
 
 
 
