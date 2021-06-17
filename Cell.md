@@ -1,4 +1,4 @@
 # Diagrama da classe Cell
-<img src="CellUML.svg">
+<img style="width: 50%;" src="CellUML.svg">
 
 <br><br><br><br>
