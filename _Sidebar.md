@@ -17,16 +17,20 @@ git push
 </details>-->
 
 <details>
-    <img src="logo2002.jpg">
     <summary><a href="Javascript">Javascript</a></summary>
     <ul>
-        <li> <a href="">A classe Cell</a></li>
-        <li> <a href="">A classe Grid</a></li>
-        <li> <a href="">A classe GenerationControl</a></li>
-        <li> <a href=""> </a></li>
-        <li> <a href=""> </a></li>
-        <li> <a href=""> </a></li>
-        <li> <a href=""> </a></li>
-        <li> <a href=""> </a></li>
+        <li> 
+            <details>
+                <summary><a href="Classes">Classes</a></summary>
+                 <li> <a href="">A classe Cell</a></li>
+                <li> <a href="">A classe Grid</a></li>
+                <li> <a href="">A classe GenerationControl</a></li>
+                <li> <a href=""> </a></li>
+                <li> <a href=""> </a></li>
+                <li> <a href=""> </a></li>
+                <li> <a href=""> </a></li>
+                <li> <a href=""> </a></li>
+            </details>
+        </li>
     </ul>
 </details>
