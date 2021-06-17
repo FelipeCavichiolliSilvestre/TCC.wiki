@@ -1,4 +1,4 @@
-<details>
+<!--<details>
     <summary><a href="../">HTML</a></summary>
     <ul>
         <li> <a href="../">...</a></li>
@@ -10,10 +10,10 @@
     <ul>
         <li> <a href="../">...</a></li>
     </ul>
-</details>
+</details>-->
 
 <details>
-    <summary><a href="../Javascript">Javascript</a></summary>
+    <summary><a href="Javascript.md">Javascript</a></summary>
     <ul>
         <li> <a href="../">A classe Cell</a></li>
         <li> <a href="../">A classe Grid</a></li>
