@@ -24,15 +24,15 @@ git push
         <details>
             <summary>Classes</summary>
             <ul>
-                <li> <a href="./Cell">A classe Cell</a></li>
-                <li> <a href="">A classe Grid</a></li>
-                <li> <a href="">A classe Board</a></li>
-                <li> <a href="">A classe Pattern</a></li>
-                <li> <a href="">A classe PatternControl</a></li>
-                <li> <a href="">A classe DragBar</a></li>
-                <li> <a href="">A classe RulesControl</a></li>
-                <li> <a href="">A classe GenerationControl</a></li>
-                <li> <a href="">A classe GameOfLife</a></li>
+                <li><a href="Cell">A classe Cell</a></li>
+                <li><a href="">A classe Grid</a></li>
+                <li><a href="">A classe Board</a></li>
+                <li><a href="">A classe Pattern</a></li>
+                <li><a href="">A classe PatternControl</a></li>
+                <li><a href="">A classe DragBar</a></li>
+                <li><a href="">A classe RulesControl</a></li>
+                <li><a href="">A classe GenerationControl</a></li>
+                <li><a href="">A classe GameOfLife</a></li>
             </ul>
         </details>
     </ul>
