@@ -1,5 +1,5 @@
 # Diagrama da classe Cell
 
-![](CellUML.svg)
+<img align="center" width="50%" src="CellUML.svg">>
 
 <br><br><br><br>
