@@ -26,19 +26,19 @@ Define o tamanho de cada célula em pixels. Seu valor é definido por passagem d
 
 ## alive :bool
 
-Define o estado atual da célula.
+Define o estado atual da célula.  
 <br><br>
 
 
 ## nextGen :bool
 
-Define qual será o estado da célula na proxima geração. Se faz necessário ter 2 váriaveis diferentes para o estado atual e para o estado futuro da célula pois a cada geração o estado futuro de <b>TODAS</b> as células são definidas <b>SIMULTANEAMENTE</b>
+Define qual será o estado da célula na proxima geração. Se faz necessário ter 2 váriaveis diferentes para o estado atual e para o estado futuro da célula pois a cada geração o estado futuro de <b>TODAS</b> as células são definidas <b>SIMULTANEAMENTE</b>  
 <br><br>
 
 ## neighbours :Cell[ ]
 
 Um array unidimensional de instâncias Cell, armazena os vizinhos da célula. Em um grid bidimensional quadrado uma célula só pode possuir 3,5 ou 8 vizinhos.  
-O seu valor é definido a partir do método [setNeighbours](.)
+O seu valor é definido a partir do método [setNeighbours](.)  
 <br><br><br><br>
 
 
