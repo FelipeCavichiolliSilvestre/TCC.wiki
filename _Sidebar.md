@@ -1,7 +1,7 @@
 <details>
     <summary>Javascript</summary>
-    <ul>
-        <li><a href="Regras de Negócio">Regras de negócio</a></li>
+    <!-- <ul> -->
+        <a href="Regras de Negócio">Regras de negócio</a>
         <details>
             <summary><a href="Classes">Classes</a></summary>
             <ul>
@@ -15,7 +15,7 @@
                 <li><a href="GameOfLife">A classe GameOfLife</a></li>
             </ul>
         </details>
-    </ul>
+    <!-- </ul> -->
 </details>
 
 
