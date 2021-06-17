@@ -4,6 +4,6 @@
 ---
 
 
-<!-- O diagrama de Classes foi desenvolvido usando a ferramenta [LucidChart](/lucid.app).   -->
+O diagrama de Classes foi desenvolvido usando a ferramenta [LucidChart](/lucid.app).  
 
 <br><br><br><br>
