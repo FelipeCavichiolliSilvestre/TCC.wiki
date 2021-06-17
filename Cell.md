@@ -1,3 +1,12 @@
+# Concepção
+As intâncias de Cell serão as células do Autônomo Celular. A classe foi projetada para ser utilizada em um array bidimensional.<br>
+As principais funcionalidade da classe Cell são:
+* Guardar um estado binário
+* Alterar o estado binário através das gerações
+* Se desenhar no &lt;canvas&gt;
+<br><br><br><br>
+
+
 # Diagrama da classe Cell
 
 <p align="center"><img  width="50%" src="CellUML.svg"></p>
@@ -17,7 +26,7 @@ Esta variável armazena a posição Y da célula no canvas. Seu valor é definid
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 <br><br>
 
-
+	
 ## width :int
 
 Define o tamanho de cada célula em pixels. Seu valor é definido por passagem de argumento através do construtor.<br>
@@ -55,5 +64,5 @@ Retorno:
 
 
 
-<br><br><br><br>
 
+<br><br><br><br>
