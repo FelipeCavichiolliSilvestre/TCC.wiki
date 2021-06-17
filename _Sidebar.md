@@ -16,15 +16,11 @@ git push
     </ul>
 </details>-->
 
-<style>
-    details details{
-        text-indent: 100px;
-    }
 
-</style>
 
 <details>
     <summary><a href="Javascript">Javascript</a></summary>
+    <ul>
     <details>
         <summary><a href="Classes">Classes</a></summary>
         <ul>
@@ -38,4 +34,5 @@ git push
             <li> <a href=""> </a></li>
         </ul>
     </details>
+    </ul>
 </details>
