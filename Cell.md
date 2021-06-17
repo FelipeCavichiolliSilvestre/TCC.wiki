@@ -8,14 +8,14 @@
 
 Esta variável armazena a posição X da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.  
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.  
-
+<br><br>
 
 
 ## y :int
   
 Esta variável armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.  
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.  
-
+<br><br>
 
 
 ## width :int
@@ -32,10 +32,11 @@ Define o tamanho de cada célula em pixels. Seu valor é definido por passagem d
 
 ## Construtor
 Argumentos:
-	* x :int
-	* y :int
-	* width :int
+* x :int
+* y :int
+* width :int
 
+O constrututor recebe como argumento os valores de iniciais de 'x','y' e 'width'
 
 
 
