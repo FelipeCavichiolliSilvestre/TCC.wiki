@@ -1,3 +1,3 @@
-<embed src="ClassDiagram.pdf" width="800px" height="2100px" />
+<img src="ClassDiagram.svg">
 
 <br><br><br><br>
