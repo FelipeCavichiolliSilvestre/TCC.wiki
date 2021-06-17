@@ -17,7 +17,7 @@ git push
 </details>-->
 
 <details>
-    <img src="img/logo2002.jpg">
+    <img src="logo2002.jpg">
     <summary><a href="javascript/Javascript">Javascript</a></summary>
     <ul>
         <li> <a href="">A classe Cell</a></li>
