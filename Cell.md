@@ -3,7 +3,7 @@ As intâncias de Cell serão as células do autônomo celular. A classe foi proj
 As principais funcionalidades da classe Cell são:
 * Guardar um estado binário
 * Alterar o estado binário com o passar das gerações
-* Se desenhar no &lt;canvas&gt;
+* Se desenhar no &lt;canvas&gt;<br>
 <br><br><br><br>
 
 
