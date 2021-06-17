@@ -100,7 +100,7 @@ Parâmetros:
 Retorno:
 * void
 
-A classe Cell utilizará os atributos 'x','y' e 'width' para determinar em qual posição ela se encontra no "grid" que foi passado por argumento.<br>
+A setNeighbours utilizará os atributos 'x','y' e 'width' para determinar em qual posição a célula se encontra no "grid" que foi passado por argumento.<br>
 Utilizará então essa informação, juntamnete com o "grid", para popular o atributo 'neighbours' com as suas células vizinhas.<br>
 Nota: Células nas bordas do "grid" não possuem 8 vizinhos, a implicação disso no autônomo celular é que essas células possuem um número fixo de células mortas.<br>
 <br><br>
@@ -110,6 +110,10 @@ Nota: Células nas bordas do "grid" não possuem 8 vizinhos, a implicação diss
 ## countNeighboursAlive
 Parâmetros:
 * void
+
+Retorno:
+* int
+
 
 
 
