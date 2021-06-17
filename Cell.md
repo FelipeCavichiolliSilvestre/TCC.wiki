@@ -13,7 +13,7 @@ Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.
 
 ## y :int
   
-Esta variável armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.  
+	Esta variável armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.  
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.  
 <br><br>
 
