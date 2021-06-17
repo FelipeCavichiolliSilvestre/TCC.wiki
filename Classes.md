@@ -1,3 +1,3 @@
-<img src="ClassDiagram.svg">
+<img src="ClassDiagram.png">
 
 <br><br><br><br>
