@@ -24,7 +24,7 @@ git push
         <details>
             <summary>Classes</summary>
             <ul>
-                <li> <a href="Cell">A classe Cell</a></li>
+                <li> <a href="./Cell">A classe Cell</a></li>
                 <li> <a href="">A classe Grid</a></li>
                 <li> <a href="">A classe Board</a></li>
                 <li> <a href="">A classe Pattern</a></li>
