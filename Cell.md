@@ -45,7 +45,7 @@ O seu valor é definido a partir do método [setNeighbours](.)<br>
 
 # Métodos
 
-## Construtor
+## calculateNextGen( bornRules :bool[9], surviveRules :bool[9] ):void
 Argumentos:
 * x :int
 * y :int
