@@ -1,6 +1,6 @@
 <!--
-git commit -m "Changed sidebar"
-
+git commit -a -m "Changed sidebar"
+git push
 
 <details>
     <summary><a href="../">HTML</a></summary>
@@ -17,7 +17,7 @@ git commit -m "Changed sidebar"
 </details>-->
 
 <details>
-    <summary><a href="../Javascript">Javascript</a></summary>
+    <summary><a href="./Javascript">Javascript</a></summary>
     <ul>
         <li> <a href="../">A classe Cell</a></li>
         <li> <a href="../">A classe Grid</a></li>
