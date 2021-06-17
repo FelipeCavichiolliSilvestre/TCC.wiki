@@ -1,6 +1,6 @@
 # Concepção
 As intâncias de Cell serão as células do Autônomo Celular. A classe foi projetada para ser utilizada em um array bidimensional.<br>
-As principais funcionalidade da classe Cell são:
+As principais funcionalidades da classe Cell são:
 * Guardar um estado binário
 * Alterar o estado binário através das gerações
 * Se desenhar no &lt;canvas&gt;
@@ -10,6 +10,8 @@ As principais funcionalidade da classe Cell são:
 # Diagrama da classe Cell
 
 <p align="center"><img  width="50%" src="CellUML.svg"></p>
+
+<br><br><br><br>
 
 # Atributos
 
