@@ -45,12 +45,13 @@ O seu valor é definido a partir do método [setNeighbours](.)<br>
 
 # Métodos
 
-## calculateNextGen( bornRules :bool[9], surviveRules :bool[9] ):void
+## Construtor
 Argumentos:
 * x :int
 * y :int
 * width :int
-
+Retorno:
+* void
 
 
 
