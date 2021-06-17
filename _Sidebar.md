@@ -16,6 +16,13 @@ git push
     </ul>
 </details>-->
 
+<style>
+    details details{
+        text-indent: 100px;
+    }
+
+</style>
+
 <details>
     <summary><a href="Javascript">Javascript</a></summary>
     <details>
