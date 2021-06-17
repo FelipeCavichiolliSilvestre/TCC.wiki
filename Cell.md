@@ -20,7 +20,12 @@ Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.
 
 ## width :int
 
-Define o tamanho de cada célula em pixels. Seu valor é definido por passagem de argumento através do construtor.  
+Define o tamanho de cada célula em pixels. Seu valor é definido por passagem de argumento através do construtor.
+
+
+
+<br><br><br><br>
+
 
 
 # Métodos
@@ -33,5 +38,6 @@ Argumentos:
 
 
 
-<br><br><br><br> 
+
+<br><br><br><br>
 
