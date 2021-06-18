@@ -2,7 +2,9 @@
     <summary>Cell</summary>
     <ul>
         <a href="#concepção">Concepção</a>
+        <br>
         <a href="#diagrama-da-classe-cell">Diagrama de Classe</a>
+        <br>
         <details>
             <summary><a href="#atributos">Atributos</a></summary>
             <ul>
@@ -22,7 +24,7 @@
                <li><a href="#setneighbours">setneighbours</a></li>
                <li><a href="#countNeighboursAlive">countNeighboursAlive</a></li>
                <li><a href="#calculateNextGen">calculateNextGen</a></li>
-               <li><a href="#update">update</a></li>
+               <li><a href="#update">update	</a></li>
             </ul>
         </details>
     </ul>
