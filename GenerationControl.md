@@ -1,5 +1,5 @@
 <details>
-    <summary>Cell</summary>
+    <summary>Classe GenerationControl</summary>
     <ul>
         <a href="#concepção">Concepção</a>
         <br>
