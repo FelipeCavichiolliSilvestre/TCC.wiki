@@ -3,7 +3,7 @@
     <ul>
         <a href="Regras de Negócio">Regras de negócio</a>
         <details>
-            <summary><a href="Classes">Classes</a></summary>
+            <summary>Classes</summary>
             <ul>
                 <li><a href="Cell">A classe Cell</a></li>
                 <li><a href="Board">A classe Board</a></li>
