@@ -1,3 +1,38 @@
+<details>
+    <summary>Cell</summary>
+    <ul>
+        <a href="#concepção">Concepção</a>
+        <a href="#diagrama-da-classe-cell">Diagrama de Classe</a>
+        <details>
+            <summary><a href="#atributos">Atributos</a></summary>
+            <ul>
+               <li><a href="#x-int">x</a></li>
+               <li><a href="#y-int">y</a></li>
+               <li><a href="#width-int">width</a></li>
+               <li><a href="#alive-bool--false">alive</a></li>
+               <li><a href="#nextgen-bool--false">nextGen</a></li>
+               <li><a href="#neighbours-cell-">neighbours</a></li>
+            </ul>
+        </details>
+        <details>
+            <summary><a href="métodos">Métodos</a></summary>
+            <ul>
+               <li><a href="#construtor">Construtor</a></li>
+               <li><a href="#drawself">drawself</a></li>
+               <li><a href="#setneighbours">setneighbours</a></li>
+               <li><a href="#countNeighboursAlive">countNeighboursAlive</a></li>
+               <li><a href="#calculateNextGen">calculateNextGen</a></li>
+               <li><a href="#update">update</a></li>
+            </ul>
+        </details>
+    </ul>
+</details>
+
+<br><br><br><br>
+
+
+
+
 # Concepção
 As intâncias de Cell serão as células do autônomo celular. A classe foi projetada para ser utilizada em um array bidimensional.<br>
 As principais funcionalidades da classe Cell são:
