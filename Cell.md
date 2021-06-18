@@ -24,6 +24,8 @@ As principais funcionalidades da classe Cell são:
 ## x :int
 
 Esta variável armazena a posição X da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
+
+
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 <br><br>
 
@@ -32,11 +34,13 @@ Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 ## y :int
 
 Esta variável armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
+
+
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 <br><br>
 
 
-	
+
 ## width :int
 
 Define o tamanho de cada célula em pixels. Seu valor é definido por passagem de argumento através do construtor.<br>
@@ -61,6 +65,7 @@ Define qual será o estado da célula na proxima geração. Se faz necessário t
 ## neighbours :Cell[ ]
 
 Um array unidimensional de instâncias Cell, armazena os vizinhos da célula. Em um grid bidimensional quadrado uma célula só pode possuir 3,5 ou 8 vizinhos.<br>
+
 O seu valor é definido a partir do método [setNeighbours](.)<br>
 <br><br><br><br>
 
@@ -88,6 +93,8 @@ Retorno:
 * void
 
 Caso a célula esteja viva a desenhará no &lt;canvas&gt;, há também uma diminuição nas dimensões da célula, de forma que entre duas células vivas exista um espaço vazio.<br><br>
+
+
 Nota: Em escalas pequenas o espaço vazio é menor que um pixel, acarretando na junção visual das células<br>
 <br><br>
 
@@ -102,6 +109,8 @@ Retorno:
 
 A setNeighbours utilizará os atributos 'x','y' e 'width' para determinar em qual posição a célula se encontra no "grid" que foi passado por argumento.<br>
 Utilizará então essa informação, juntamnete com o "grid", para popular o atributo 'neighbours' com as suas células vizinhas.<br><br>
+
+
 Nota: Células nas bordas do "grid" não possuem 8 vizinhos, a implicação disso no autônomo celular é que essas células possuem um número fixo de células mortas.<br>
 <br><br>
 
@@ -120,7 +129,28 @@ Iterará sobre o atributo 'neighbours' e contará quantas células vizinhas est�
 
 
 ## calculateNextGen
+Parâmetros:
+* bornRules :bool[9]
+* surviveRules :bool[9]
 
+Retorno:
+* void
+
+Determina qual será o estado da célula na próxima geração com base nas regras passadas por argumento. <br>
+
+Esse novo estado é então atríbuido ao atributo 'nextGen'<br>
+<br><br>
+
+
+
+## update
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Atualiza o estado da célula ao atribuir o valor do atributo 'nextGen' ao atributo 'alive'<br>
 
 
 
