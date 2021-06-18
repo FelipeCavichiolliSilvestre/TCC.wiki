@@ -11,7 +11,7 @@
             </ul>
         </details>
         <details>
-            <summary><a href="métodos">Métodos</a></summary>
+            <summary><a href="#métodos">Métodos</a></summary>
             <ul>
             </ul>
         </details>
