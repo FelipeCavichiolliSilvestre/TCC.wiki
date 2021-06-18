@@ -23,7 +23,7 @@ As principais funcionalidades da classe Cell são:
 # Atributos
 ## x :int
 
-Esta variável armazena a posição X da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br>
+Esta variável armazena a posição X da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 <br><br>
 
@@ -31,7 +31,7 @@ Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 
 ## y :int
 
-Esta variável armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br>
+Esta variável armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 <br><br>
 
@@ -87,7 +87,7 @@ Parâmetros:
 Retorno:
 * void
 
-Caso a célula esteja viva a desenhará no &lt;canvas&gt;, há também uma diminuição nas dimensões da célula, de forma que entre duas células vivas exista um espaço vazio.<br>
+Caso a célula esteja viva a desenhará no &lt;canvas&gt;, há também uma diminuição nas dimensões da célula, de forma que entre duas células vivas exista um espaço vazio.<br><br>
 Nota: Em escalas pequenas o espaço vazio é menor que um pixel, acarretando na junção visual das células<br>
 <br><br>
 
@@ -101,7 +101,7 @@ Retorno:
 * void
 
 A setNeighbours utilizará os atributos 'x','y' e 'width' para determinar em qual posição a célula se encontra no "grid" que foi passado por argumento.<br>
-Utilizará então essa informação, juntamnete com o "grid", para popular o atributo 'neighbours' com as suas células vizinhas.<br>
+Utilizará então essa informação, juntamnete com o "grid", para popular o atributo 'neighbours' com as suas células vizinhas.<br><br>
 Nota: Células nas bordas do "grid" não possuem 8 vizinhos, a implicação disso no autônomo celular é que essas células possuem um número fixo de células mortas.<br>
 <br><br>
 
@@ -114,7 +114,12 @@ Parâmetros:
 Retorno:
 * int
 
+Iterará sobre o atributo 'neighbours' e contará quantas células vizinhas estão vivas. Retornará o número de células vivas.<br>
+<br><br>
 
+
+
+## calculateNextGen
 
 
 
