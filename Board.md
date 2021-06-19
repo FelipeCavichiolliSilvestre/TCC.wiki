@@ -44,12 +44,20 @@
 <br><br><br><br>
 
 
-
+ 
 
 
 # Concepção
 
-
+A classe Board representa o tabuleiro como um todo, ele é responsável não só pelo armazenamento das várias células.
+As principais funcionalidades/responsabilidades da classe Board são:
+* Criar um vetor bidimensional de Cell baseado no tamanho da tela do usúario
+* Guardar quais regras estão sendo usadas atualmente
+* Ser capaz de modificar essas regras
+* Desenhar as células do vetor
+* Ser capaz de avançar uma geração
+* Ser capaz de alterar o estado de uma célula
+* Ser capaz de registrar o clique do mouse e desenhar nessa célula
 
 <br><br><br><br>
 
