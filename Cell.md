@@ -59,7 +59,7 @@ As principais funcionalidades/responsabilidades da classe Cell são:
 # Atributos
 ## x :int
 
-Esta variável armazena a posição X da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
+Este atributo armazena a posição X da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
 
 
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
@@ -69,7 +69,7 @@ Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
 
 ## y :int
 
-Esta variável armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
+Este atributo armazena a posição Y da célula no canvas. Seu valor é definido por passagem de argumento através do construtor.<br><br>
 
 
 Nota: (0,0) é a coordenada refernete ao topo esquerdo do canvas.<br>
