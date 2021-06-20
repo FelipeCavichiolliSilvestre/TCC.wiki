@@ -3,16 +3,31 @@
     <ul>
         <a href="#concepção">Concepção</a>
         <br>
-        <a href="#diagrama-da-classe-">Diagrama de Classe</a>
+        <a href="#diagrama-da-classe-board">Diagrama de Classe</a>
         <br>
         <details>
             <summary><a href="#atributos">Atributos</a></summary>
             <ul>
+                <li><a href="#grid-cell--">grid</a></li>
+                <li><a href="#cellwidth-int--15">cellWidth</a></li>
+                <li><a href="#winwidth-int--0">winWidth</a></li>
+                <li><a href="#winheight-int--0">winHeight</a></li>
+                <li><a href="#bornrules-bool9--0-0-0-1-0-0-0-0-0">bornRules</a></li>
+                <li><a href="#surviverules-bool9--0-0-1-1-0-0-0-0-0">surviveRules</a></li>
             </ul>
         </details>
         <details>
             <summary><a href="#métodos">Métodos</a></summary>
             <ul>
+                <li><a href="#construtor">Construtor</a></li>
+                <li><a href="#drawgrid">drawGrid</a></li>
+                <li><a href="#creategrid">createGrid</a></li>
+                <li><a href="#stepforward">stepForward</a></li>
+                <li><a href="#userClickedCanvas">userClickedCanvas</a></li>
+                <li><a href="#userResizedWindow">userResizedWindow</a></li>
+                <li><a href="#updateBornRules">updateBornRules</a></li>
+                <li><a href="#updateSurviveRules">updateSurviveRules</a></li>
+                <li><a href="#setCellState">setCellState</a></li>
             </ul>
         </details>
     </ul>
