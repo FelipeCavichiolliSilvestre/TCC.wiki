@@ -20,30 +20,6 @@
 <br><br><br><br>
 
 
-
-
-<details>
-    <summary>Board Class</summary>
-    <ul>
-        <a href="#concepção">Concepção</a>
-        <br>
-        <a href="#diagrama-da-classe-">Diagrama de Classe</a>
-        <br>
-        <details>
-            <summary><a href="#atributos">Atributos</a></summary>
-            <ul>
-            </ul>
-        </details>
-        <details>
-            <summary><a href="métodos">Métodos</a></summary>
-            <ul>
-            </ul>
-        </details>
-    </ul>
-</details>
-<br><br><br><br>
-
-
  
 
 
@@ -75,7 +51,59 @@ As principais funcionalidades/responsabilidades da classe Board são:
 
 
 # Atributos
+## grid :Cell[ ][ ]
 
+Este atributo armazena todas as células do grid. Ele é criado pela função createGrid()<br>
+<br><br>
+
+
+
+## cellWidth :int = 15
+
+Define qual o tamanho de cada célula. É utilizado para criar o grid e as Cell.<br>
+<br><br>
+
+
+
+## winWidth :int
+
+A largura atual da janela do usuário. É utilizado para criar o grid. <br><br>
+
+Nota: Seu valor inicial é o atributo 'innerWidth' do objeto 'window':
+```javascript
+window.innerWidth
+```
+<br><br>
+
+
+
+## winHeight :int
+
+A altura atual da janela do usuário. É utilizado para criar o grid. <br><br>
+
+Nota: Seu valor inicial é o atributo 'innerHeight' do objeto 'window':
+```javascript
+window.innerHeight
+```
+<br><br>
+
+
+
+
+## bornRules :bool[9] = [0, 0, 0, 1, 0, 0, 0, 0, 0]
+
+Define as condições para que um nascimento ocorra. <br>
+
+O index 'i' nos diz se um nascimento ocorrerá ou não se determinada célula morta tiver 'i' vizinhos vivos.<br>
+<br><br>
+
+
+
+## surviveRules :bool[9] = [0, 0, 1, 1, 0, 0, 0, 0, 0]
+
+Define as condições para que uma célula sobreviva ocorra. <br>
+
+O index 'i' nos diz se determinada célula viva sobreviverá ou não caso tiver 'i' vizinhos vivos.<br>
 <br><br><br><br>
 
 
