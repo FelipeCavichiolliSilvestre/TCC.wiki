@@ -116,7 +116,7 @@ Parâmetros:
 * y :int
 * width :int
 
-Inicia o valor dos atributos 'x','y' e 'width' com base nos argumentos passados pelo construtor.<br>
+Inicia o valor dos atributos '<a href="#x-int">x</a>','<a href="#y-int">y</a>' e '<a href="#y-width">width</a>' com base nos argumentos passados pelo construtor.<br>
 <br><br>
 
 
