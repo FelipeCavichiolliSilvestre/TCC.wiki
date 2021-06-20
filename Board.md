@@ -43,7 +43,7 @@ As principais funcionalidades/responsabilidades da classe Board são:
 
 # Diagrama da classe Board
 
-<p align="center"><img  width="50%" src="BoardUML.svg"></p>
+<p align="center"><img  width="50%" src="UML.svg"></p>
 <br><br><br><br>
 
 
@@ -53,23 +53,23 @@ As principais funcionalidades/responsabilidades da classe Board são:
 # Atributos
 ## grid :Cell[ ][ ]
 
-Este atributo armazena todas as células do grid. Ele é criado pela função createGrid()<br>
+Este atributo armazena todas as células do grid. Ele é criado pela função [createGrid](). <br>
 <br><br>
 
 
 
 ## cellWidth :int = 15
 
-Define qual o tamanho de cada célula. É utilizado para criar o grid e as Cell.<br>
+Define qual o tamanho de cada célula. É utilizado para criar o grid e as Cell. <br>
 <br><br>
 
 
 
-## winWidth :int
+## winWidth :int = 0
 
 A largura atual da janela do usuário. É utilizado para criar o grid. <br><br>
 
-Nota: Seu valor inicial é o atributo 'innerWidth' do objeto 'window':
+Nota: Seu valor é coletado usando o atributo 'innerWidth' do objeto 'window':
 ```javascript
 window.innerWidth
 ```
@@ -77,11 +77,11 @@ window.innerWidth
 
 
 
-## winHeight :int
+## winHeight :int = 0
 
 A altura atual da janela do usuário. É utilizado para criar o grid. <br><br>
 
-Nota: Seu valor inicial é o atributo 'innerHeight' do objeto 'window':
+Nota: Seu valor é coletado usando o atributo 'innerHeight' do objeto 'window':
 ```javascript
 window.innerHeight
 ```
@@ -94,7 +94,7 @@ window.innerHeight
 
 Define as condições para que um nascimento ocorra. <br>
 
-O index 'i' nos diz se um nascimento ocorrerá ou não se determinada célula morta tiver 'i' vizinhos vivos.<br>
+O index 'i' nos diz se um nascimento ocorrerá ou não se determinada célula morta tiver 'i' vizinhos vivos. <br>
 <br><br>
 
 
@@ -103,7 +103,7 @@ O index 'i' nos diz se um nascimento ocorrerá ou não se determinada célula mo
 
 Define as condições para que uma célula sobreviva ocorra. <br>
 
-O index 'i' nos diz se determinada célula viva sobreviverá ou não caso tiver 'i' vizinhos vivos.<br>
+O index 'i' nos diz se determinada célula viva sobreviverá ou não caso tiver 'i' vizinhos vivos. <br>
 <br><br><br><br>
 
 
@@ -112,7 +112,111 @@ O index 'i' nos diz se determinada célula viva sobreviverá ou não caso tiver 
 
 # Métodos
 ## Construtor
+Parâmetros:
+* void
 
+Chama os métodos [userResizedWindow]() e [createGrid]() como forma de setup inicial. <br>
+Adiciona dois _event listerners_:
+* Quando o [CANVAS]() for clicado chama a função [userClickedCanvas]()
+* Quando a janela for redimensionada chama a função [userResizedWindow]()
+```javascript
+CANVAS.addEventListener("click", this.userClickedCanvas.bind(this), false)
+window.addEventListener("resize", this.userResizedWindow.bind(this), false)
+```
+<br><br>
+
+
+
+## drawGrid
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Desenha cada célula presente no atributo [grid]() no &lt;canvas&gt; <br>
+<br><br>
+
+
+
+## createGrid
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Com base no tamanho da célula e da janela, cria um vetor bidimensional de objetos Cell. <br>
+Atribui esse vetor ao atributo [grid]() e chama a função [drawGrid](#drawGrid). <br>
+<br><br>
+
+
+
+## stepForward
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Avança uma geração do autônomo celular. <br>
+Faz isso ao chamar a função Cell.[calculateNextGen]() e Cell.[update]() de cada célula presente no [grid]() <br>
+Ao final, chama a função [drawGrid](#drawGrid) <br>
+<br><br>
+
+
+
+##  userClickedCanvas
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Captura a posição que o clique ocorreu no &lt;canvas&gt; e inverte o estado da célula naquela posição.<br>
+<br><br>
+
+
+
+
+## userResizedWindow
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Captura a altura e a largura da janela do usuário e os insere nos atributos [winHeight]() e [winwidth]() respectivamente. <br>
+Também atualiza a altura e a largura do [CANVAS]() para então chamar a função [createGrid](#creategrid)<br>
+<br><br>
+
+
+
+## updateBornRules
+Parâmetros:
+* newRules :bool[9]
+
+Atualiza o atributo [bornRules]() com o valor passado por argumento<br>
+<br><br>
+
+
+
+## updateSurviveRules
+Parâmetros:
+* newRules :bool[9]
+
+Atualiza o atributo [bornRules]() com o valor passado por argumento<br>
+<br><br>
+
+
+
+## setCellState
+Parâmetros:
+* i :int
+* j :int
+* state :bool
+
+Define o estado da célula na posição "i", "j" do atributo [grid]() par ao valor boleano contido em "state". <br>
 <br><br><br><br>
 
 
