@@ -1,8 +1,10 @@
-Documentação em português do trabalho sobre Autônomos Celulares. <br>
-Documenta todas as 3 linguagens utilizadas no projeto: 
-1. HTML
-2. CSS
-3. Javascript.
+O objetivo desse projeto é a criação de um autônomo celular 2D interativo.<br>
 
+Funcionalidades Principais:
+* Tutorial
+* Desenhar padrões no autônomo
+* Controlar o avanço das gerações
+* Modificar as regras do autônomo celular de forma rápida e fácil
+* Padrões pré-definidos
 
 <br><br><br><br>
