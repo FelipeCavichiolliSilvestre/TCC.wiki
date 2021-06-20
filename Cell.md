@@ -102,7 +102,7 @@ Define qual será o estado da célula na proxima geração. Se faz necessário t
 
 Um array unidimensional de instâncias Cell, armazena os vizinhos da célula. Em um grid bidimensional quadrado uma célula só pode possuir 3,5 ou 8 vizinhos.<br>
 
-O seu valor é definido a partir do método [setNeighbours](.)<br>
+O seu valor é definido pelo método [setNeighbours](#setneighbours)<br>
 <br><br><br><br>
 
 
@@ -116,7 +116,7 @@ Parâmetros:
 * y :int
 * width :int
 
-Inicia o valor dos atributos '<a href="#x-int">x</a>','<a href="#y-int">y</a>' e '<a href="#y-width">width</a>' com base nos argumentos passados pelo construtor.<br>
+Inicia o valor dos atributos [x](#x-int), [y](#y-int) e [width](#width-int) com base nos argumentos passados pelo construtor.<br>
 <br><br>
 
 
@@ -143,7 +143,7 @@ Parâmetros:
 Retorno:
 * void
 
-A setNeighbours utilizará os atributos 'x','y' e 'width' para determinar em qual posição a célula se encontra no "grid" que foi passado por argumento.<br>
+A setNeighbours utilizará os atributos [x](#x-int), [y](#y-int) e [width](#width-int) para determinar em qual posição a célula se encontra no "grid" que foi passado por argumento.<br>
 Utilizará então essa informação, juntamnete com o "grid", para popular o atributo 'neighbours' com as suas células vizinhas.<br><br>
 
 
@@ -159,7 +159,7 @@ Parâmetros:
 Retorno:
 * int
 
-Iterará sobre o atributo 'neighbours' e contará quantas células vizinhas estão vivas. Retornará o número de células vivas.<br>
+Iterará sobre o atributo [neighbours](#neighbours-cell-) e contará quantas células vizinhas estão vivas. Retornará o número de células vivas.<br>
 <br><br>
 
 
@@ -174,7 +174,7 @@ Retorno:
 
 Determina qual será o estado da célula na próxima geração com base nas regras passadas por argumento. <br>
 
-Esse novo estado é então atríbuido ao atributo 'nextGen'<br>
+Esse novo estado é então atríbuido ao atributo [nextGen](#nextgen-bool--false)<br>
 <br><br>
 
 
@@ -186,7 +186,7 @@ Parâmetros:
 Retorno:
 * void
 
-Atualiza o estado da célula ao atribuir o valor do atributo 'nextGen' ao atributo 'alive'<br>
+Atualiza o estado da célula ao atribuir o valor do atributo [nextGen](#nextgen-bool--false) ao atributo [alive](#alive-bool--false)<br>
 
 
 
