@@ -6,7 +6,7 @@
         <a href="#diagrama-da-classe-cell">Diagrama de Classe</a>
         <br>
         <details>
-            <summary><a href="#atributos">Atributos</a></summary>
+            <summary>Atributos</summary>
             <ul>
                <li><a href="#x-int">x</a></li>
                <li><a href="#y-int">y</a></li>
@@ -17,7 +17,7 @@
             </ul>
         </details>
         <details>
-            <summary><a href="#métodos">Métodos</a></summary>
+            <summary>Métodos</summary>
             <ul>
                <li><a href="#construtor">Construtor</a></li>
                <li><a href="#drawself">drawself</a></li>

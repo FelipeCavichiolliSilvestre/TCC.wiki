@@ -3,15 +3,15 @@
     <ul>
         <a href="#concepção">Concepção</a>
         <br>
-        <a href="#diagrama-da-classe-">Diagrama de Classe</a>
+        <a href="#diagrama-da-classe-patterncontrol">Diagrama de Classe</a>
         <br>
         <details>
-            <summary><a href="#atributos">Atributos</a></summary>
+            <summary>Atributos</summary>
             <ul>
             </ul>
         </details>
         <details>
-            <summary><a href="#métodos">Métodos</a></summary>
+            <summary>Métodos</summary>
             <ul>
             </ul>
         </details>
@@ -30,7 +30,7 @@
 
 
 
-# Diagrama da classe
+# Diagrama da classe PatternControl
 
 <p align="center"><img  width="50%" src="UML.svg"></p>
 <br><br><br><br>

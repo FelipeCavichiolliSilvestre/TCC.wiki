@@ -6,7 +6,7 @@
         <a href="#diagrama-da-classe-board">Diagrama de Classe</a>
         <br>
         <details>
-            <summary><a href="#atributos">Atributos</a></summary>
+            <summary>Atributos</summary>
             <ul>
                 <li><a href="#grid-cell--">grid</a></li>
                 <li><a href="#cellwidth-int--15">cellWidth</a></li>
@@ -17,7 +17,7 @@
             </ul>
         </details>
         <details>
-            <summary><a href="#métodos">Métodos</a></summary>
+            <summary>Métodos</summary>
             <ul>
                 <li><a href="#construtor">Construtor</a></li>
                 <li><a href="#drawgrid">drawGrid</a></li>
