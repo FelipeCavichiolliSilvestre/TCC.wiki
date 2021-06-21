@@ -24,6 +24,12 @@
 
 # Concepção
 
+A classe RulesControl é responsável por modificar as regras do autônomo celular. <br>
+Suas principais funcionalidade/responsabilidades são:
+* Modificar as regras de sobrevivência
+* Modificar as regras de nascimento
+* Minimizar a interface gráfica
+* Permitir que o usuário ajuste a posição da interface gráfica na tela
 <br><br><br><br>
 
 
