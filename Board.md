@@ -150,7 +150,7 @@ Retorno:
 * void
 
 Desenha cada célula presente no atributo [grid](#grid-cell--) no &lt;canvas&gt;<br>
-Faz isso ao chamar a função [Cell.drawSelf]() de cada célula presente no atributo [grid](#grid-cell--)
+Faz isso ao chamar a função [Cell.drawSelf](cell#drawself) de cada célula presente no atributo [grid](#grid-cell--)
 <br><br>
 
 
