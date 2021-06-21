@@ -41,7 +41,7 @@ A classe GenerationControl deve ser capaz de realizar 5 funções:
 * Pausar a simulação
 * Modificar a velocidade da simulação
 * Resetar o tabuleiro
-* Minimizar
+* Minimizar a interface gráfica
 
 Todas essas funcionalidades se conectam com a interface do usuário por meio de _event listeners_. <br>
 <br><br><br><br>
