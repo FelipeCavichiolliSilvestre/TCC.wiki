@@ -232,7 +232,7 @@ Parâmetros:
 * j :int
 * state :bool
 
-Define o estado da célula na posição "i", "j" do atributo [grid](#grid-cell--) par ao valor boleano contido em "state". <br>
+Define o estado da célula na posição "i", "j" do atributo [grid](#grid-cell--) para o valor boleano contido em "state". <br>
 <br><br><br><br>
 
 
