@@ -32,7 +32,7 @@
 
 # Diagrama da classe RulesControl
 
-<p align="center"><img  width="50%" src="UML.svg"></p>
+<p align="center"><img  width="50%" src="RulesControlUML.svg"></p>
 <br><br><br><br>
 
 
