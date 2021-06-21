@@ -68,7 +68,7 @@ As principais funcionalidades/responsabilidades da classe Board são:
 # Atributos
 ## grid :Cell[ ][ ]
 
-Este atributo armazena todas as células do grid. Ele é criado pela função [createGrid](). <br>
+Este atributo armazena todas as células do grid. Ele é criado pela função [createGrid](#creategrid). <br>
 <br><br>
 
 
@@ -130,10 +130,10 @@ O index 'i' nos diz se determinada célula viva sobreviverá ou não caso tiver 
 Parâmetros:
 * void
 
-Chama os métodos [userResizedWindow]() e [createGrid]() como forma de setup inicial. <br>
+Chama os métodos [userResizedWindow](#userResizedWindow) e [createGrid](#creategrid) como forma de setup inicial. <br>
 Adiciona dois _event listerners_:
-* Quando o [CANVAS]() for clicado chama a função [userClickedCanvas]()
-* Quando a janela for redimensionada chama a função [userResizedWindow]()
+* Quando o [CANVAS]() for clicado chama a função [userClickedCanvas](#userClickedCanvas)
+* Quando a janela for redimensionada chama a função [userResizedWindow](#userResizedWindow)
 ```javascript
 CANVAS.addEventListener("click", this.userClickedCanvas.bind(this), false)
 window.addEventListener("resize", this.userResizedWindow.bind(this), false)
@@ -149,7 +149,7 @@ Parâmetros:
 Retorno:
 * void
 
-Desenha cada célula presente no atributo [grid]() no &lt;canvas&gt; <br>
+Desenha cada célula presente no atributo [grid](#grid-cell--) no &lt;canvas&gt; <br>
 <br><br>
 
 
@@ -162,7 +162,7 @@ Retorno:
 * void
 
 Com base no tamanho da célula e da janela, cria um vetor bidimensional de objetos Cell. <br>
-Atribui esse vetor ao atributo [grid]() e chama a função [drawGrid](#drawGrid). <br>
+Atribui esse vetor ao atributo [grid](#grid-cell--) e chama a função [drawGrid](#drawGrid). <br>
 <br><br>
 
 
@@ -175,7 +175,7 @@ Retorno:
 * void
 
 Avança uma geração do autônomo celular. <br>
-Faz isso ao chamar a função Cell.[calculateNextGen]() e Cell.[update]() de cada célula presente no [grid]() <br>
+Faz isso ao chamar a função [calculateNextGen](cell#calculateNextGen) e [Cell.update](cell#update) de cada célula presente no [grid](#grid-cell--) <br>
 Ao final, chama a função [drawGrid](#drawGrid) <br>
 <br><br>
 
@@ -201,7 +201,7 @@ Parâmetros:
 Retorno:
 * void
 
-Captura a altura e a largura da janela do usuário e os insere nos atributos [winHeight]() e [winwidth]() respectivamente. <br>
+Captura a largura e a altura da janela do usuário e os insere nos atributos [winWidth](#winwidth-int--0) e [winHeight](#winheight-int--0) respectivamente. <br>
 Também atualiza a altura e a largura do [CANVAS]() para então chamar a função [createGrid](#creategrid)<br>
 <br><br>
 
@@ -211,7 +211,7 @@ Também atualiza a altura e a largura do [CANVAS]() para então chamar a funçã
 Parâmetros:
 * newRules :bool[9]
 
-Atualiza o atributo [bornRules]() com o valor passado por argumento<br>
+Atualiza o atributo [bornRules](#bornrules-bool9--0-0-0-1-0-0-0-0-0) com o valor passado por argumento<br>
 <br><br>
 
 
@@ -220,7 +220,7 @@ Atualiza o atributo [bornRules]() com o valor passado por argumento<br>
 Parâmetros:
 * newRules :bool[9]
 
-Atualiza o atributo [bornRules]() com o valor passado por argumento<br>
+Atualiza o atributo [surviveRules](#surviverules-bool9--0-0-1-1-0-0-0-0-0) com o valor passado por argumento<br>
 <br><br>
 
 
@@ -231,7 +231,7 @@ Parâmetros:
 * j :int
 * state :bool
 
-Define o estado da célula na posição "i", "j" do atributo [grid]() par ao valor boleano contido em "state". <br>
+Define o estado da célula na posição "i", "j" do atributo [grid](#grid-cell--) par ao valor boleano contido em "state". <br>
 <br><br><br><br>
 
 
