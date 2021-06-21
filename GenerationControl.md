@@ -52,7 +52,7 @@ Todas essas funcionalidades se conectam com a interface do usuário por meio de 
 
 # Diagrama da classe GenerationControl
 
-<p align="center"><img  width="50%" src="UML.svg"></p>
+<p align="center"><img  width="50%" src="GenerationControlUML.svg"></p>
 <br><br><br><br>
 
 
