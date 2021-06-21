@@ -149,7 +149,8 @@ Parâmetros:
 Retorno:
 * void
 
-Desenha cada célula presente no atributo [grid](#grid-cell--) no &lt;canvas&gt; <br>
+Desenha cada célula presente no atributo [grid](#grid-cell--) no &lt;canvas&gt;<br>
+Faz isso ao chamar a função [Cell.drawSelf]() de cada célula presente no atributo [grid](#grid-cell--)
 <br><br>
 
 
@@ -175,8 +176,8 @@ Retorno:
 * void
 
 Avança uma geração do autônomo celular. <br>
-Faz isso ao chamar a função [calculateNextGen](cell#calculateNextGen) e [Cell.update](cell#update) de cada célula presente no [grid](#grid-cell--) <br>
-Ao final, chama a função [drawGrid](#drawGrid) <br>
+Faz isso ao chamar a função [calculateNextGen](cell#calculateNextGen) e [Cell.update](cell#update) de cada célula presente no [grid](#grid-cell--). <br>
+Ao final, chama a função [drawGrid](#drawGrid). <br>
 <br><br>
 
 
