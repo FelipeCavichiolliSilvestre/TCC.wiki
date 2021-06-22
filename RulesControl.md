@@ -8,11 +8,18 @@
         <details>
             <summary>Atributos</summary>
             <ul>
+                <li><a href="#boardobj-board">boardObj</a></li>
+                <li><a href="#dragbar-dragbar">dragBar</a></li>
+                <li><a href="#ishided-bool--false">isHided</a></li>
             </ul>
         </details>
         <details>
             <summary>Métodos</summary>
             <ul>
+                <li><a href="#construtor">Construtor</a></li>
+                <li><a href="#userChangedBornRules">userChangedBornRules</a></li>
+                <li><a href="#userChangedSurviveRules">userChangedSurviveRules</a></li>
+                <li><a href="#userClickedHide">userClickedHide</a></li>
             </ul>
         </details>
     </ul>
@@ -31,6 +38,7 @@ Suas principais funcionalidade/responsabilidades são:
 * Minimizar a interface gráfica
 * Permitir que o usuário ajuste a posição da interface gráfica na tela
 
+Todas essas funcionalidades se conectam com a interface do usuário por meio de _event listeners_. <br>
 <br><br><br><br>
 
 
@@ -57,7 +65,6 @@ Este atributo armazena o objeto [Board](board) que terá as regras controladas p
 ## dragBar :DragBar
 
 Este atributo armazena o objeto [DragBar](dragbar), responsável pela movimentação da interface gráfica pelo usuário. <br>
-<!-- Os argumentos passados no construtor de DragBar são [RULES_DRAG_BAR]() e [RULES_MENU](). <br> -->
 <br><br>
 
 
@@ -77,10 +84,61 @@ Parâmetros:
 * boardObject :Board
 
 O objeto Board passado por argumento é atribuido ao atributo [boardObj](#boardobj-board). <br>
+Cria o objeto DragBar passando como argumento [RULES_DRAG_BAR]() e [RULES_MENU]().<br>
+```javascript
+this.dragBar = new DragBar(RULES_DRAG_BAR, RULES_MENU)
+```
 Adiciona 19 _event listeners_:
 * Quando o usuário modificar uma das 9 checkboxs contidas em [BORN_CHECKBOX]() chama a função [userChangedBornRules](#userChangedBornRules)
-* 
-*
+* Quando o usuário modificar uma das 9 checkboxs contidas em [SURVIVE_CHECKBOX]() chama a função [userChangedSurviveRules](#userChangedSurviveRules)
+* Quando o usuário clicar em [RULES_HIDE_BTN]() chama a função [userClickedHide](#userClickedHide)
+```javascript
+for (var i = 0; i < BORN_CHECKBOX.length; i++) {
+    BORN_CHECKBOX[i].addEventListener("input", this.userChangedBornRules.bind(this))
+}
+
+for (var i = 0; i < SURVIVE_CHECKBOX.length; i++) {
+    SURVIVE_CHECKBOX[i].addEventListener("input", this.userChangedSurviveRules.bind(this))
+}
+
+RULES_HIDE_BTN.addEventListener("click", this.userClickedHide.bind(this))
+```
+<br><br>
+
+
+## userChangedBornRules
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+
+Cria um array de boleano baseado nas checkboxs presentes em [BORN_CHECKBOX]() e o passa como argumento da função [Board.updateBornRules]() do objeto Board contido em [boardObj](#boardObj-Board). <br>
+<br><br>
+
+
+
+## userChangedSurviveRules
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+
+Cria um array de boleano baseado nas checkboxs presentes em [SURVIVE_CHECKBOX]() e o passa como argumento da função [Board.updateSurviveRules]() do objeto Board contido em [boardObj](#boardObj-Board). <br>
+<br><br>
+
+
+
+## userClickedHide
+Parâmetro:
+* void
+
+Retorno:
+* void
+
+Alterna a visibilidade de [RULES_DRAWER]() entre "flex" e "none". <br>
+Rotaciona [RULES_HIDE_BTN]() 180°. <br>
 <br><br><br><br>
-
-
