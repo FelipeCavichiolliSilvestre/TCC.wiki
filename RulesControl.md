@@ -30,6 +30,7 @@ Suas principais funcionalidade/responsabilidades são:
 * Modificar as regras de nascimento
 * Minimizar a interface gráfica
 * Permitir que o usuário ajuste a posição da interface gráfica na tela
+
 <br><br><br><br>
 
 
@@ -46,7 +47,24 @@ Suas principais funcionalidade/responsabilidades são:
 
 
 # Atributos
+## boardObj :Board
 
+Este atributo armazena o objeto [Board](board) que terá as regras controladas pela RulesControl <br>
+<br><br>
+
+
+
+## dragBar :DragBar
+
+Este atributo armazena o objeto [DragBar](dragbar), responsável pela movimentação da interface gráfica pelo usuário. <br>
+<!-- Os argumentos passados no construtor de DragBar são [RULES_DRAG_BAR]() e [RULES_MENU](). <br> -->
+<br><br>
+
+
+
+## isHided :bool = false
+
+Atributo que representa se a interface gráfica de RulesControl está ou não vísivel.<br>
 <br><br><br><br>
 
 
@@ -55,7 +73,14 @@ Suas principais funcionalidade/responsabilidades são:
 
 # Métodos
 ## Construtor
+Parâmetros:
+* boardObject :Board
 
+O objeto Board passado por argumento é atribuido ao atributo [boardObj](#boardobj-board). <br>
+Adiciona 19 _event listeners_:
+* Quando o usuário modificar uma das 9 checkboxs contidas em [BORN_CHECKBOX]() chama a função [userChangedBornRules](#userChangedBornRules)
+* 
+*
 <br><br><br><br>
 
 
