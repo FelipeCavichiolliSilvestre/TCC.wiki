@@ -58,7 +58,7 @@ As principais funcionalidades/responsabilidades da classe Board são:
 
 # Diagrama da classe Board
 
-<p align="center"><img  width="50%" src="UML.svg"></p>
+<p align="center"><img  width="50%" src="BoardUML.svg"></p>
 <br><br><br><br>
 
 
