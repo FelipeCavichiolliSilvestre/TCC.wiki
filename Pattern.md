@@ -137,7 +137,7 @@ Retorno:
 * void
 
 Cria uma &lt;div&gt; contendo a imagem do padrão, o título, a descrição e o botão para plotar. <br>
-A &lt;div&gt; possui duas _crianças_:
+A &lt;div&gt; possui dois _filhos_:
 * &lt;div&gt; retornada pela função [createLeft](#createleft)
 * &lt;div&gt; retornada pela função [createRight](#createright)
 <br><br>
@@ -152,7 +152,7 @@ Retorno:
 * &lt;div&gt;
 
 Cria e retorna uma &lt;div&gt; contendo a imagem do padrão. <br>
-A &lt;div&gt; possui uma _criança_:
+A &lt;div&gt; possui um _filho_:
 * &lt;img&gt; retornada pela função [createImage](#createimage)
 <br><br>
 
@@ -197,7 +197,7 @@ Retorno:
 * &lt;div&gt;
 
 Cria e retorna uma &lt;div&gt; contendo a imagem do padrão. <br>
-A &lt;div&gt; possui três _crianças_:
+A &lt;div&gt; possui três _filhos_:
 * &lt;h1&gt; retornada pela função [createTitle](#createtitle)
 * &lt;p&gt; retornada pela função [createDescription](#createdescription)
 * &lt;button&gt; retornada pela função [createButton](#createbutton)
@@ -250,7 +250,7 @@ Retorno:
 * void
 
 Insere o atributo [patternDiv](#patterndiv-div) na interface gráfica de [PatternControl](patterncontrol) <br>
-Faz isso ao adicionar o atributo atributo [patternDiv](#patterndiv-div) como _criança_ de [PATTERNS_AREA_DIV]().
+Faz isso ao adicionar o atributo atributo [patternDiv](#patterndiv-div) como _filho_ de [PATTERNS_AREA_DIV]().
 ```javascript
 PATTERNS_AREA_DIV.appendChild(this.patternDiv)
 ```
