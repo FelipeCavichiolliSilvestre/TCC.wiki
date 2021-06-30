@@ -8,10 +8,10 @@
         <details>
             <summary>Atributos</summary>
             <ul>
-                <li><a href=""></a></li>
-                <li><a href=""></a></li>
-                <li><a href=""></a></li>
-                <li><a href=""></a></li>
+                <li><a href="#bar-html-tag">BAR</a></li>
+                <li><a href="#div-div">DIV</a></li>
+                <li><a href="#xoffset-int">xOffset</a></li>
+                <li><a href="#yoffset-int">yOffset</a></li>
             </ul>
         </details>
         <details>
@@ -65,7 +65,18 @@ Atributo que contém a &lt;div&gt; que terá a posição controlada. <br>
 
 
 
-## BAR :ElementoHTML
+## xOffset :int
+
+Armazena a distância (no eixo X) entre o clique que iniciou o _drag_ e o topo esquerdo da [DIV](#div-div). <br>
+Utilizado para calcular com precisão como a [DIV](#div-div) deve se movimentar. <br>
+<br><br>
+
+
+
+## yOffset :int
+
+Armazena a distância (no eixo Y) entre o clique que iniciou o _drag_ e o topo esquerdo da [DIV](#div-div). <br>
+Utilizado para calcular com precisão como a [DIV](#div-div) deve se movimentar. <br>
 <br><br><br><br>
 
 
@@ -74,5 +85,49 @@ Atributo que contém a &lt;div&gt; que terá a posição controlada. <br>
 
 # Métodos
 ## Construtor
+Parâmetros:
+* bar :HTML tag
+* div :&lt;div&gt;
 
+Retorno:
+* void
+
+Inicia os atributos [BAR](#bar-html-tag) e [DIV](#div-div) com os valores passados pelos argumentos "bar" e "div" respectivamente. <br>
+Define o atributo "draggable" de [BAR](#bar-html-tag) para verdadeiro. <br>
+```javascript
+this.BAR.draggable = true
+```
+Adiciona 6 _event listeners_:
+* Quando o usuário começar a arrastar [BAR](#bar-html-tag) chama a função [userStartDrag](#userstartdrag)
+* Enquanto o usuário estiver arrastando [BAR](#bar-html-tag) chama a função [userIsDragging](#userisdragging)
+
+```javascript
+this.BAR.addEventListener("dragstart", this.userStartDrag.bind(this))
+this.BAR.addEventListener("drag", this.userIsDragging.bind(this))
+```
+<br><br>
+
+
+
+## userStartDrag
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Captura a distância entre o clique que iniciou o _drag_ e o topo esquerdo da [DIV](#div-div). <br>
+Armazena então a diferença do eixo X no atributo [xOffset](xoffset-int) e a diferença do eixo Y no atributo [yOffset](yoffset-int) <br>
+<br><br>
+
+
+
+## userIsDragging
+Parâmetros:
+* void
+
+Retorno:
+* void
+
+Atualiza os atributos "top" e "left" de [DIV](#div-div) com base na posição atual do _drag_. <br>
 <br><br><br><br>
