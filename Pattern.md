@@ -11,7 +11,7 @@
                 <li><a href="#patterndraw-bool--">patternDraw</a></li>
                 <li><a href="#titletext-string">titleText</a></li>
                 <li><a href="#descriptiontext-string">descriptionText</a></li>
-                <li><a href="#plotbtn-button">plotBtn</a></li>
+                <li><a href="#btn-button">btn</a></li>
                 <li><a href="#patterndiv-div">patternDiv</a></li>
             </ul>
         </details>
@@ -97,7 +97,7 @@ A descrição do padrão, contém informações como: comportamento, curiosidade
 
 
 
-## plotBtn :&lt;button&gt;
+## btn :&lt;button&gt;
 
 Atributo que armazena a tag &lt;button&gt; que será utilizada para plotar o padrão. <br><br>
 

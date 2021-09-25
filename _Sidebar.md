@@ -17,25 +17,3 @@
         </details>
     </ul>
 </details>
-
-
-
-<!--
-git commit -a -m "Changed sidebar"
-git push
-
-<details>
-    <summary><a href="../">HTML</a></summary>
-    <ul>
-        <li> <a href="../">...</a></li>
-    </ul>
-</details>
-
-<details>
-    <summary><a href="../">CSS</a></summary>
-    <ul>
-        <li> <a href="../">...</a></li>
-    </ul>
-</details>-->
-
-
