@@ -1,7 +1,6 @@
 <details>
     <summary>Javascript</summary>
     <ul>
-        <a href="Regras de Negócio">Regras de negócio</a>
         <details>
             <summary>Classes</summary>
             <ul>
